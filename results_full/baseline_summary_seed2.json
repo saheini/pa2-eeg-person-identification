@@ -1,0 +1,60 @@
+{
+  "random": {
+    "n_gallery_subjects": 186,
+    "n_probe_segments": 5580,
+    "rank1": 0.324910394265233,
+    "rank5": 0.5639784946236559,
+    "eer": 0.19409051075268818,
+    "auc": 0.8864684023297491,
+    "chance_rank1": 0.005376344086021506,
+    "method": "bandpower_distance",
+    "split": "random",
+    "split_desc": "random segments 80/10/10 (as Cui et al.)",
+    "seed": 2,
+    "softmax_acc": 0.957168458781362,
+    "logreg_fit_s": 4.5
+  },
+  "ec2eo": {
+    "n_gallery_subjects": 186,
+    "n_probe_segments": 27900,
+    "rank1": 0.1900358422939068,
+    "rank5": 0.3953763440860215,
+    "eer": 0.2493828405017921,
+    "auc": 0.833438734139785,
+    "chance_rank1": 0.005376344086021506,
+    "method": "bandpower_distance",
+    "split": "ec2eo",
+    "split_desc": "train EC, test EO",
+    "seed": 2,
+    "softmax_acc": 0.6431182795698924,
+    "logreg_fit_s": 2.2
+  },
+  "eo2ec": {
+    "n_gallery_subjects": 186,
+    "n_probe_segments": 27900,
+    "rank1": 0.16344086021505377,
+    "rank5": 0.3629032258064516,
+    "eer": 0.2758132258064516,
+    "auc": 0.802412941218638,
+    "chance_rank1": 0.005376344086021506,
+    "method": "bandpower_distance",
+    "split": "eo2ec",
+    "split_desc": "train EO, test EC",
+    "seed": 2,
+    "softmax_acc": 0.6167383512544803,
+    "logreg_fit_s": 2.6
+  },
+  "openset": {
+    "n_gallery_subjects": 37,
+    "n_probe_segments": 5550,
+    "rank1": 0.4009009009009009,
+    "rank5": 0.7028828828828829,
+    "eer": 0.21711211211211212,
+    "auc": 0.8705344826808791,
+    "chance_rank1": 0.02702702702702703,
+    "method": "bandpower_distance",
+    "split": "openset",
+    "split_desc": "37 unseen subjects: reference EC, probe EO",
+    "seed": 2
+  }
+}

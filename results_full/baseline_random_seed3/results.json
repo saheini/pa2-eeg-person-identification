@@ -1,0 +1,15 @@
+{
+  "n_gallery_subjects": 186,
+  "n_probe_segments": 5580,
+  "rank1": 0.32526881720430106,
+  "rank5": 0.5838709677419355,
+  "eer": 0.1885402329749104,
+  "auc": 0.8913043794802867,
+  "chance_rank1": 0.005376344086021506,
+  "method": "bandpower_distance",
+  "split": "random",
+  "split_desc": "random segments 80/10/10 (as Cui et al.)",
+  "seed": 3,
+  "softmax_acc": 0.9526881720430107,
+  "logreg_fit_s": 4.3
+}

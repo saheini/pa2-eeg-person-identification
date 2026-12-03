@@ -1,0 +1,15 @@
+{
+  "n_gallery_subjects": 186,
+  "n_probe_segments": 27900,
+  "rank1": 0.1645878136200717,
+  "rank5": 0.36401433691756274,
+  "eer": 0.27518106630824374,
+  "auc": 0.803252970967742,
+  "chance_rank1": 0.005376344086021506,
+  "method": "bandpower_distance",
+  "split": "eo2ec",
+  "split_desc": "train EO, test EC",
+  "seed": 3,
+  "softmax_acc": 0.6194982078853046,
+  "logreg_fit_s": 2.3
+}

@@ -1,0 +1,12 @@
+# data (public MPI-LEMON data, too large; see README)
+data/
+*.npz
+# trained models (too large)
+*.pt
+# figures of single runs (all thesis figures come from the notebooks)
+results*/**/*.png
+# logs, caches, system files
+*.log
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

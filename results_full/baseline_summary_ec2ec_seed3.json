@@ -1,0 +1,17 @@
+{
+  "ec2ec": {
+    "n_gallery_subjects": 186,
+    "n_probe_segments": 2790,
+    "rank1": 0.3971326164874552,
+    "rank5": 0.6548387096774193,
+    "eer": 0.16886360215053764,
+    "auc": 0.9108762096774193,
+    "chance_rank1": 0.005376344086021506,
+    "method": "bandpower_distance",
+    "split": "ec2ec",
+    "split_desc": "only EC: random segments 80/10/10",
+    "seed": 3,
+    "softmax_acc": 0.9483870967741935,
+    "logreg_fit_s": 2.9
+  }
+}

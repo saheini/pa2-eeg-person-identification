@@ -1,0 +1,17 @@
+{
+  "eo2eo": {
+    "n_gallery_subjects": 186,
+    "n_probe_segments": 2790,
+    "rank1": 0.4229390681003584,
+    "rank5": 0.6727598566308244,
+    "eer": 0.1623127956989247,
+    "auc": 0.9158668646953404,
+    "chance_rank1": 0.005376344086021506,
+    "method": "bandpower_distance",
+    "split": "eo2eo",
+    "split_desc": "only EO: random segments 80/10/10",
+    "seed": 2,
+    "softmax_acc": 0.9523297491039426,
+    "logreg_fit_s": 2.1
+  }
+}
